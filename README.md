@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Yash Pachauri 👋
 
-<!--
-**yash1981-git/yash1981-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI/ML), Bennett University
 
-Here are some ideas to get you started:
+💻 Skills:
+- Python
+- SQL
+- C++
+- Machine Learning
+- Deep Learning
+- NLP
+- OpenCV
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Projects:
+- Customer Churn Prediction
+- Movie Recommendation System
+- Spam Email Classifier
+- SQL Sales Analytics
+
+📫 Email:
+yashpachauri52@gmail.com
+
+🔗 LinkedIn:
+linkedin.com/in/yash-pachauri-718951340
